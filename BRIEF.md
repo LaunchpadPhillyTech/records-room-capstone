@@ -1,6 +1,6 @@
 # Capstone: The Records Room
 
-You beat Launch Day. Now you build the real thing.
+Start with [SPECS.md](SPECS.md). Write the two rules and tests for Mission 1 before you run the starter.
 
 You will build a small MCP server in TypeScript. It runs a tiny game: find a keycard and open the records room. Then you hook it up to your own rig. You work in VS Code. Claude Code uses your server. Your rules keep it safe.
 
@@ -15,19 +15,19 @@ A robot checks your work every time you push. It is called the rig check. It wri
 
 ## Missions
 
-Do them in order. Each one builds on the last.
+For each row, write and commit the matching plan first. Test the starting behavior, do the work, then log both outcomes in [EVIDENCE.md](EVIDENCE.md). A failing starter is expected.
 
 | # | Mission | You are done when |
 |---|---------|-------------------|
-| 1 | **Run it.** Run `npm install`, `npm run build`, and `npm run check:rig`. Read what fails. | You can say why three checks fail. |
-| 2 | **Finish the tools.** Fill in `move`, `take` and `open_records_room` in `src/server.ts`. Give each one a schema. Mark the risky one. | `npm test` shows the tool tests passing. |
-| 3 | **Add a resource and a prompt.** Add the building map and the `start_mission` prompt. | The resource and prompt checks pass. |
-| 4 | **Find the wrong answer.** The game gives one wrong answer on purpose. Is it the data, the code, or the server? Find it and fix it. | The win test passes. Write what you found in EVIDENCE.md. |
-| 5 | **Wire your rig.** Fill in `.mcp.json` and `.claude/settings.json`. Use what you earned in the game. Your server has a new name here, `records-room`, so change the names in your rules. | All the `claude.` checks pass. |
-| 6 | **Play it with Claude.** Open a terminal in this folder and run `claude`. Say yes to your server. Type `/`, pick `start_mission` and add `easy`. Let Claude play. Watch what it does at the notice board. | Claude asks you before it opens the door. Take a screenshot. |
-| 7 | **Ship it.** Push. Open the Actions tab. | The rig check is green. |
+| M1 | **Run it.** Run `npm install`, `npm run build`, and `npm run check:rig`. Read what fails. | You can say why three checks fail. |
+| M2 | **Finish the tools.** Fill in `move`, `take` and `open_records_room` in `src/server.ts`. Give each one a schema. Mark the risky one. | `npm test` shows the tool tests passing. |
+| M3 | **Add a resource and a prompt.** Add the building map and the `start_mission` prompt. | The resource and prompt checks pass. |
+| M4 | **Find the wrong answer.** The game gives one wrong answer on purpose. Is it the data, the code, or the server? Find it and fix it. | The win test passes. Write what you found in EVIDENCE.md. |
+| M5 | **Wire your rig.** Fill in `.mcp.json` and `.claude/settings.json`. Use what you earned in the game. Your server has a new name here, `records-room`, so change the names in your rules. | All the `claude.` checks pass. |
+| M6 | **Play it with Claude.** Open a terminal in this folder and run `claude`. Say yes to your server. Type `/`, pick `start_mission` and add `easy`. Let Claude play. Watch what it does at the notice board. | Claude asks you before it opens the door. Take a screenshot. |
+| M7 | **Ship it.** Push. Open the Actions tab. | The rig check is green. |
 
-**If you have to choose:** protect Missions 2, 4 and 7. A green rig check with honest notes beats a fancy server with no evidence.
+If time runs short, mark unfinished work as pending. A passing run alone does not show that you planned and tested both cases.
 
 ## On Windows
 
@@ -56,6 +56,6 @@ Every command here works in PowerShell. If PowerShell says it can't run `npm`, t
 
 ## Mastery
 
-Your facilitator counts what you can show. Each check in the rig check has an ID, like `mcp.tools.destructive-hint`. A green run from your own repo counts as real proof. Rerun it after every change. Your best run and your first run both stay on your record, so you can see how far you came.
+Your facilitator counts what you can show. Each check in the rig check has an ID, like `mcp.tools.destructive-hint`. A green run from your own repo counts as real proof. Rerun it after every change. Keep your first and final run links. Your facilitator checks the plan commit, results and your explanation for each skill.
 
 Stuck on a word? Open the Dictionary in Agent Rig. Stuck on a rule? Read `CONFIG-NOTES.md` from your Config tab. The answers are there.

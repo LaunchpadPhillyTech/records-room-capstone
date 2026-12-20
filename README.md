@@ -1,6 +1,6 @@
 # Records Room capstone
 
-Start with [BRIEF.md](BRIEF.md). Write your proof in [EVIDENCE.md](EVIDENCE.md).
+Read [BRIEF.md](BRIEF.md). For each mission, write the rules and cases in [SPECS.md](SPECS.md) before you build. Compare your results in [EVIDENCE.md](EVIDENCE.md). The starter has failing checks for you to fix.
 
 ```bash
 npm install
