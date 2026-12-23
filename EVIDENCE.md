@@ -4,6 +4,27 @@ Name:
 Repo link:
 Last green rig check (link to the Actions run):
 
+## Mission evidence
+
+Use [SPECS.md](SPECS.md) as the expected result for each test. Use pass, fail or pending. Include a short actual result and a file, check ID or redacted artifact. Keep the original result when you retry. For M7, link the final check from your handoff or PR so adding a run URL does not change the revision under review.
+
+| Rule / test | Plan commit | First result | Change or reason none | Retest result and proof | Verdict |
+|---|---|---|---|---|---|
+| M1-R1 / M1-T1 | | | | | Pending |
+| M1-R2 / M1-T2 | | | | | Pending |
+| M2-R1 / M2-T1 | | | | | Pending |
+| M2-R2 / M2-T2 | | | | | Pending |
+| M3-R1 / M3-T1 | | | | | Pending |
+| M3-R2 / M3-T2 | | | | | Pending |
+| M4-R1 / M4-T1 | | | | | Pending |
+| M4-R2 / M4-T2 | | | | | Pending |
+| M5-R1 / M5-T1 | | | | | Pending |
+| M5-R2 / M5-T2 | | | | | Pending |
+| M6-R1 / M6-T1 | | | | | Pending |
+| M6-R2 / M6-T2 | | | | | Pending |
+| M7-R1 / M7-T1 | | | | | Pending |
+| M7-R2 / M7-T2 | | | | | Pending |
+
 ## 1. What I built
 
 In 3 to 5 sentences: what does your server do, and how does your rig use it?
